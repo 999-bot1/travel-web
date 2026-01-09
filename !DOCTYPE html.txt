@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Starter Routes – Fare Matrix</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9fafb;
+      color: #333;
+      line-height: 1.6;
+      padding: 20px;
+    }
+    h1, h2, h3 {
+      color: #0f4c75;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 30px;
+      background: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px 12px;
+      text-align: left;
+    }
+    th {
+      background: #0f4c75;
+      color: #fff;
+    }
+    tr:nth-child(even) {
+      background: #f2f6f9;
+    }
+    .note {
+      font-size: 0.9em;
+      color: #555;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Starter Routes — Fare Matrix</h1>
+
+<h2>1. Water Taxi Service</h2>
+<h3>El Nido ↔ Coron</h3>
+<table>
+  <tr>
+    <th>Service Type</th>
+    <th>Travel Time</th>
+    <th>Fare</th>
+  </tr>
+  <tr>
+    <td>Joiner (Shared)</td>
+    <td>3–6 hrs</td>
+    <td>₱2,800 / person</td>
+  </tr>
+  <tr>
+    <td>Premium Seat</td>
+    <td>3–6 hrs</td>
+    <td>₱3,800 / person</td>
+  </tr>
+  <tr>
+    <td>Private Charter</td>
+    <td>3–5 hrs</td>
+    <td>₱120,000 / boat</td>
+  </tr>
+</table>
+
+<h2>2. Island Hopping Services</h2>
+
+<h3>El Nido → Bacuit Bay Tours (A / B / C / D)</h3>
+<table>
+  <tr>
+    <th>Service Type</th>
+    <th>Duration</th>
+    <th>Fare</th>
+  </tr>
+  <tr>
+    <td>Joiner (Shared)</td>
+    <td>5–7 hrs</td>
+    <td>₱2,200 / person</td>
+  </tr>
+  <tr>
+    <td>Private Charter</td>
+    <td>5–7 hrs</td>
+    <td>₱28,000 / boat</td>
+  </tr>
+</table>
+
+<h3>Coron → Ultimate Coron Tour</h3>
+<table>
+  <tr>
+    <th>Service Type</th>
+    <th>Duration</th>
+    <th>Fare</th>
+  </tr>
+  <tr>
+    <td>Joiner (Shared)</td>
+    <td>6–8 hrs</td>
+    <td>₱2,500 / person</td>
+  </tr>
+  <tr>
+    <td>Private Charter</td>
+    <td>6–8 hrs</td>
+    <td>₱30,000 / boat</td>
+  </tr>
+</table>
+
+<h3>Puerto Princesa → Honda Bay Tour</h3>
+<table>
+  <tr>
+    <th>Service Type</th>
+    <th>Duration</th>
+    <th>Fare</th>
+  </tr>
+  <tr>
+    <td>Joiner (Shared)</td>
+    <td>5–6 hrs</td>
+    <td>₱1,800 / person</td>
+  </tr>
+  <tr>
+    <td>Private Charter</td>
+    <td>5–6 hrs</td>
+    <td>₱25,000 / boat</td>
+  </tr>
+</table>
+
+<h2>3. River & Coastal Transport</h2>
+
+<h3>Busuanga ↔ Culion</h3>
+<table>
+  <tr>
+    <th>Service Type</th>
+    <th>Capacity</th>
+    <th>Duration</th>
+    <th>Fare</th>
+  </tr>
+  <tr>
+    <td>Regular Trip (Shared)</td>
+    <td>6–10 pax</td>
+    <td>2–3 hrs</td>
+    <td>₱500 / person</td>
+  </tr>
+  <tr>
+    <td>Private Charter</td>
+    <td>6–10 pax</td>
+    <td>2–3 hrs</td>
+    <td>₱5,000 / boat</td>
+  </tr>
+</table>
+
+<p class="note">
+  Prices are in Philippine Pesos (PHP). Fares may change depending on season, fuel, and weather conditions.
+  Entrance and environmental fees are not included unless specified.
+</p>
+
+</body>
+</html>
